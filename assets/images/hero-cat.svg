@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-label="Gato comunitario en Santa Ana">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#2C6E6F"/><stop offset=".62" stop-color="#F4E8D5"/><stop offset="1" stop-color="#E89A3D"/></linearGradient></defs>
+  <rect width="1400" height="900" fill="url(#g)"/>
+  <circle cx="1120" cy="160" r="86" fill="#fff3dc" opacity=".8"/>
+  <path fill="#fff" opacity=".28" d="M0 615c180-80 300-36 432-90 170-70 265-226 490-163 166 47 282 204 478 136v402H0z"/>
+  <path fill="#1e5152" d="M830 643c-92 0-176-66-176-174 0-96 63-178 158-190l32-95 56 91c93 17 159 94 159 190 0 111-82 178-229 178z"/>
+  <path fill="#f7d8a8" d="M742 306l82-64 14 78zm188 14l23-78 70 66z"/>
+  <circle cx="795" cy="429" r="18" fill="#f4e8d5"/><circle cx="914" cy="429" r="18" fill="#f4e8d5"/>
+  <path d="M844 477c19 16 42 16 62 0" fill="none" stroke="#f4e8d5" stroke-width="12" stroke-linecap="round"/>
+  <path d="M710 548c-98 58-163 145-166 270" fill="none" stroke="#1e5152" stroke-width="56" stroke-linecap="round"/>
+  <text x="70" y="820" fill="#fff" opacity=".55" font-family="Arial" font-size="28">Imagen de marcador preparada para sustituir por fotografia real</text>
+</svg>

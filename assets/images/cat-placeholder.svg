@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Retrato de gato">
+  <rect width="800" height="600" fill="#F4E8D5"/>
+  <circle cx="620" cy="120" r="72" fill="#E89A3D" opacity=".75"/>
+  <path fill="#2C6E6F" d="M390 472c-98 0-188-72-188-178 0-83 55-154 139-170l39-86 47 85c89 13 152 84 152 171 0 106-85 178-189 178z"/>
+  <path fill="#E89A3D" d="M300 151l76-88 21 106zm178 18l28-107 78 91z"/>
+  <circle cx="348" cy="280" r="18" fill="#fff"/><circle cx="448" cy="280" r="18" fill="#fff"/>
+  <path d="M376 331c18 13 36 13 54 0" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+</svg>

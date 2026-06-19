@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Persona voluntaria">
+  <rect width="800" height="600" fill="#F4E8D5"/>
+  <circle cx="400" cy="220" r="92" fill="#2C6E6F"/>
+  <path d="M205 560c25-118 102-180 195-180s170 62 195 180z" fill="#E89A3D"/>
+  <circle cx="360" cy="205" r="10" fill="#fff"/><circle cx="440" cy="205" r="10" fill="#fff"/>
+  <path d="M365 255c28 22 53 22 80 0" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+</svg>

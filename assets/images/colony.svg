@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-label="Colonia felina gestionada">
+  <rect width="900" height="650" fill="#fbf7ef"/>
+  <path d="M0 510c160-80 287-50 420-102 180-70 290-150 480-62v304H0z" fill="#F4E8D5"/>
+  <rect x="115" y="210" width="220" height="210" rx="8" fill="#2C6E6F"/>
+  <path d="M90 225l135-105 136 105z" fill="#E89A3D"/>
+  <circle cx="220" cy="330" r="54" fill="#fff"/>
+  <path fill="#1e5152" d="M580 475c-78 0-137-50-137-124 0-63 43-116 105-126l25-66 40 64c66 8 112 61 112 127 0 75-61 125-145 125z"/>
+  <circle cx="545" cy="338" r="12" fill="#fff"/><circle cx="615" cy="338" r="12" fill="#fff"/>
+</svg>

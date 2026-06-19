@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Noticias de la asociación">
+  <rect width="800" height="600" fill="#2C6E6F"/>
+  <rect x="95" y="95" width="610" height="410" rx="8" fill="#fff"/>
+  <rect x="145" y="150" width="260" height="28" fill="#E89A3D"/>
+  <rect x="145" y="220" width="510" height="18" fill="#d8d8d8"/>
+  <rect x="145" y="265" width="510" height="18" fill="#d8d8d8"/>
+  <rect x="145" y="310" width="340" height="18" fill="#d8d8d8"/>
+  <circle cx="580" cy="400" r="58" fill="#F4E8D5"/>
+  <path fill="#2C6E6F" d="M580 430c-35 0-62-24-62-57 0-27 18-50 46-55l11-28 17 27c31 4 52 27 52 56 0 33-27 57-64 57z"/>
+</svg>

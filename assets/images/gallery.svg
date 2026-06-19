@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Galeria felina">
+  <rect width="800" height="600" fill="#fff"/>
+  <rect x="60" y="70" width="300" height="210" fill="#F4E8D5"/><rect x="440" y="70" width="300" height="210" fill="#2C6E6F"/>
+  <rect x="60" y="330" width="300" height="210" fill="#E89A3D"/><rect x="440" y="330" width="300" height="210" fill="#F4E8D5"/>
+  <circle cx="210" cy="175" r="55" fill="#2C6E6F"/><circle cx="590" cy="175" r="55" fill="#fff"/>
+  <circle cx="210" cy="435" r="55" fill="#fff"/><circle cx="590" cy="435" r="55" fill="#2C6E6F"/>
+</svg>
